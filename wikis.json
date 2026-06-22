@@ -1,0 +1,29 @@
+{
+  "wikis": [
+    {
+      "name": "tecs",
+      "path": "C:/Users/ykomi/wiki/topics/tecs",
+      "description": "TECS（TOPPERSコンポーネントシステム）の仕様・設計・実装に関するナレッジベース"
+    },
+    {
+      "name": "tecs-0",
+      "path": "C:/Users/ykomi/wiki/topics/tecs-0",
+      "description": "tecs-0 のナレッジベース"
+    },
+    {
+      "name": "tecs_html",
+      "path": "C:/Users/ykomi/wiki/topics/tecs_html",
+      "description": "TECS 公式ドキュメント HTML ビルド（tecs-docs _build/html）のナレッジベース"
+    },
+    {
+      "name": "tecs-0-md",
+      "path": "C:/Users/ykomi/wiki/topics/tecs-0-md",
+      "description": "TECS仕様書（PDF→MD変換）のナレッジベース — tecs-0と同内容のMarkdown版"
+    },
+    {
+      "name": "tecs_md",
+      "path": "C:/Users/ykomi/wiki/topics/tecs_md",
+      "description": "TECS 公式ドキュメント Markdown 版のナレッジベース — tecs_htmlと同内容のMarkdown版"
+    }
+  ]
+}

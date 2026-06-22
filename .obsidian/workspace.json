@@ -1,0 +1,195 @@
+{
+  "main": {
+    "id": "f787f9918ab0cdff",
+    "type": "split",
+    "children": [
+      {
+        "id": "176520776e035cf2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "75b2820932c925e0",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新規タブ"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c9a378335ca21c5a",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee5535c2e2480443",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5d5366cfe877f3c7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "0c781b59fd304e5b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "1ea69aff0a446667",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e5c9cdd885b2b05e",
+    "type": "split",
+    "children": [
+      {
+        "id": "24132fa7b290f905",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8c4a2054feb258d4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "バックリンク"
+            }
+          },
+          {
+            "id": "8c9814b2e35210c0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "アウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "5b774d67cc89cc9e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "c52ab1538b24d521",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "すべてのプロパティ"
+            }
+          },
+          {
+            "id": "e2df67039c2ed328",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "アウトライン"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false,
+      "bases:新規ベースを作成": false
+    }
+  },
+  "active": "75b2820932c925e0",
+  "lastOpenFiles": [
+    "topics/tecs-1/log.md.tmp.3104.bde17c05021f",
+    "topics/tecs-1/_index.md.tmp.3104.2dccf06da209",
+    "topics/tecs-1/wiki/topics/mruby-ev3rt-tecs-reference.md.tmp.3104.cf56041918c2",
+    "topics/tecs-1/wiki/references/mruby-bridge-reference.md.tmp.3104.f1e5bc2595fc",
+    "topics/tecs-1/wiki/references/plugin-reference.md.tmp.3104.42dc95a61d03",
+    "topics/tecs-1/wiki/topics/atk2-tecs-reference.md.tmp.3104.6139752e2200",
+    "topics/tecs-1/wiki/topics/asp3-tecs-reference.md.tmp.3104.dfd942311dcc",
+    "topics/tecs-1/log.md.tmp.3104.ea6c3bdd0da9",
+    "topics/tecs-1/_index.md.tmp.3104.9bb897c71a50",
+    "topics/tecs-1/_index.md.tmp.3104.0d6e8fa70d94",
+    "topics/tecs-1/_index.md.tmp.3104.716faa9079d7",
+    "topics/tecs-1/wiki/references/tecsflow-reference.md",
+    "topics/tecs-1/wiki/references/tecsmerge-reference.md"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "E:\\Ccur\\python3\\ghrepo_2": [
+    {
+      "harness": "codex",
+      "last_digest_path": "C:\\Users\\ykomi\\wiki\\.sessions\\digests\\2026\\06\\codex-019ee23e-3a4a-7353-aaea-acb5d17f5578.md",
+      "last_seen_at": "2026-06-19T23:47:29Z",
+      "llm_wiki_session_id": "codex:019ee23e-3a4a-7353-aaea-acb5d17f5578",
+      "native_session_id": "019ee23e-3a4a-7353-aaea-acb5d17f5578"
+    }
+  ],
+  "E:\\Ccur\\ruby_tmp2\\gitrepox": [
+    {
+      "harness": "codex",
+      "last_digest_path": null,
+      "last_seen_at": "2026-06-20T01:52:14Z",
+      "llm_wiki_session_id": "codex:019ee289-872a-7e33-bc32-d2a3ea60073e",
+      "native_session_id": "019ee289-872a-7e33-bc32-d2a3ea60073e"
+    },
+    {
+      "harness": "codex",
+      "last_digest_path": null,
+      "last_seen_at": "2026-06-20T01:57:06Z",
+      "llm_wiki_session_id": "codex:019ee2bb-0861-7a11-9f71-e69d17f92c73",
+      "native_session_id": "019ee2bb-0861-7a11-9f71-e69d17f92c73"
+    },
+    {
+      "harness": "codex",
+      "last_digest_path": null,
+      "last_seen_at": "2026-06-20T02:04:03Z",
+      "llm_wiki_session_id": "codex:019ee2bf-81dc-7402-b1ba-ddc1d7221e63",
+      "native_session_id": "019ee2bf-81dc-7402-b1ba-ddc1d7221e63"
+    },
+    {
+      "harness": "codex",
+      "last_digest_path": null,
+      "last_seen_at": "2026-06-20T05:21:00Z",
+      "llm_wiki_session_id": "codex:019ee340-e332-74b0-8a57-d19b4e22eab7",
+      "native_session_id": "019ee340-e332-74b0-8a57-d19b4e22eab7"
+    }
+  ]
+}

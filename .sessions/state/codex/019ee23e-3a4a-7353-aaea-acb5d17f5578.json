@@ -1,0 +1,162 @@
+{
+  "cwd": "E:\\Ccur\\python3\\ghrepo_2",
+  "digest_count": 1,
+  "event_count": 32,
+  "git_branch": "main",
+  "git_remote": "git@github.com:ykominami/ghrepo.git",
+  "harness": "codex",
+  "last_digest_at": "2026-06-19T23:43:54Z",
+  "last_digest_path": "C:\\Users\\ykomi\\wiki\\.sessions\\digests\\2026\\06\\codex-019ee23e-3a4a-7353-aaea-acb5d17f5578.md",
+  "last_events": [
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:44:26Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:45:08Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:45:09Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "apply_patch",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:45:37Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:45:48Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:45:48Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "apply_patch",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:45:59Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:46:10Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:46:10Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:46:18Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:46:27Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "apply_patch",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:46:46Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:46:56Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:46:57Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:46:58Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:47:09Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:47:10Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:47:10Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:47:19Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-19T23:47:29Z",
+      "turn_id": "019ee245-51ff-7170-aff4-4fec5837b096"
+    }
+  ],
+  "last_seen_at": "2026-06-19T23:47:29Z",
+  "llm_wiki_session_id": "codex:019ee23e-3a4a-7353-aaea-acb5d17f5578",
+  "model": "gpt-5.5",
+  "native_session_id": "019ee23e-3a4a-7353-aaea-acb5d17f5578",
+  "privacy": "redacted",
+  "raw_transcripts": false,
+  "schema_version": 1,
+  "started_at": "2026-06-19T23:40:35Z",
+  "tool_event_count": 29,
+  "transcript_path": "C:\\Users\\ykomi\\.codex\\sessions\\2026\\06\\20\\rollout-2026-06-20T08-36-29-019ee23e-3a4a-7353-aaea-acb5d17f5578.jsonl"
+}

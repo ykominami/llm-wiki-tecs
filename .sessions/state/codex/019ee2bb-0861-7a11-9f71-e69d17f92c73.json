@@ -1,0 +1,47 @@
+{
+  "cwd": "E:\\Ccur\\ruby_tmp2\\gitrepox",
+  "event_count": 4,
+  "git_branch": "main",
+  "git_remote": "git@github.com:ykominami/gitrepox.git",
+  "harness": "codex",
+  "last_events": [
+    {
+      "hook_event_name": "SessionStart",
+      "tool_name": null,
+      "trigger": "SessionStart",
+      "ts": "2026-06-20T01:53:03Z",
+      "turn_id": null
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "mcp__serena__initial_instructions",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-20T01:56:50Z",
+      "turn_id": "019ee2bb-400f-7741-b473-06ba64ae8255"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-20T01:56:57Z",
+      "turn_id": "019ee2bb-400f-7741-b473-06ba64ae8255"
+    },
+    {
+      "hook_event_name": "PostToolUse",
+      "tool_name": "Bash",
+      "trigger": "PostToolUse",
+      "ts": "2026-06-20T01:57:06Z",
+      "turn_id": "019ee2bb-400f-7741-b473-06ba64ae8255"
+    }
+  ],
+  "last_seen_at": "2026-06-20T01:57:06Z",
+  "llm_wiki_session_id": "codex:019ee2bb-0861-7a11-9f71-e69d17f92c73",
+  "model": "gpt-5.5",
+  "native_session_id": "019ee2bb-0861-7a11-9f71-e69d17f92c73",
+  "privacy": "redacted",
+  "raw_transcripts": false,
+  "schema_version": 1,
+  "started_at": "2026-06-20T01:53:03Z",
+  "tool_event_count": 3,
+  "transcript_path": "C:\\Users\\ykomi\\.codex\\sessions\\2026\\06\\20\\rollout-2026-06-20T10-52-48-019ee2bb-0861-7a11-9f71-e69d17f92c73.jsonl"
+}

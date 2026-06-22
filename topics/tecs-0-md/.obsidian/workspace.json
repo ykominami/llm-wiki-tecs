@@ -1,0 +1,205 @@
+{
+  "main": {
+    "id": "2307a490169f7937",
+    "type": "split",
+    "children": [
+      {
+        "id": "1abf22fef59bdd54",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d88cefdf8c24cffe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "raw/notes/2026-06-18-tecs-spec-v1-3-0-1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-06-18-tecs-spec-v1-3-0-1"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5b83ac046980180a",
+    "type": "split",
+    "children": [
+      {
+        "id": "b5cd5c83012454c4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "900bb4a0ea724f5b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "ac7ce5b2b0150022",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "71cbf03df021f678",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "40ceadc27730f3d9",
+    "type": "split",
+    "children": [
+      {
+        "id": "5b134a6ac38af7fc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4b504eaeb34d042b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/concepts/tecs-plugin.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "tecs-pluginへのバックリンク"
+            }
+          },
+          {
+            "id": "8189d9212aea9ecb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/concepts/tecs-plugin.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "tecs-pluginからのアウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "5cfbc7ce5106f46a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "4be1e3cea74e819c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "すべてのプロパティ"
+            }
+          },
+          {
+            "id": "06a77482e364fa3a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "wiki/concepts/tecs-plugin.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "tecs-pluginのアウトライン"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false,
+      "bases:新規ベースを作成": false
+    }
+  },
+  "active": "d88cefdf8c24cffe",
+  "lastOpenFiles": [
+    "wiki/concepts/tecs-plugin.md",
+    "wiki/topics/tecs-component-implementation.md.tmp.13512.cbc7b4ad0d1a",
+    "wiki/concepts/tecs-join.md.tmp.13512.26eb64b192ee",
+    "wiki/concepts/tecs-composite-celltype.md.tmp.13512.b50ac164c821",
+    "wiki/concepts/tecs-port.md.tmp.13512.318a053c0418",
+    "wiki/concepts/tecs-cell.md.tmp.13512.862325958db6",
+    "wiki/concepts/tecs-celltype.md.tmp.13512.0602b46b825d",
+    "wiki/topics/tecs-component-model.md.tmp.13512.9267da6a3de9",
+    "log.md.tmp.13512.b774d1f57844",
+    "_index.md.tmp.13512.77bb65322067",
+    "log.md.tmp.13512.4f1e152847d7",
+    "wiki/topics/tecs-component-model.md",
+    "wiki/topics/tecs-overview.md",
+    "wiki/topics/tecs-cdl.md",
+    "wiki/concepts/tecs-celltype.md",
+    "wiki/topics/tecs-component-implementation.md"
+  ]
+}

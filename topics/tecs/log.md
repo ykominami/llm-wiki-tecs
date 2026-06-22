@@ -1,0 +1,120 @@
+# Wiki Activity Log
+
+## [2026-06-12] query | "RPCの書き方を教えて" → partial answer — RPC plugins undocumented, framework + CDL through 構文のみ (standard)
+## [2026-06-12] query | "アロケータの書き方を教えて" → answered from 4 wiki articles + 1 raw (standard)
+## [2026-06-12] query | "多段リレーモデルの書き方を教えて" → partial answer — TCD 概念記述 + リレーアロケータ CDL 例のみ (standard)
+## [2026-06-12] query | "CDLの文法を教えて" → answered from 2 wiki articles (standard)
+
+## [2026-06-11] query | "RPCの書き方を教えて" → partial answer — RPC plugins all undocumented, framework only (standard)
+## [2026-06-11] query | "複合セルの書き方を教えて" → answered from 3 articles + 1 raw (standard)
+## [2026-06-11] query | "アクティブの書き方を教えて" → answered from 5 articles + 2 raw (standard)
+## [2026-06-11] query | "コールバックの書き方を教えて" → answered from 4 articles (standard)
+## [2026-06-11] query | "呼び口配列の書き方を教えて" → answered from 4 articles (standard)
+## [2026-06-11] query | "合流の書き方を教えて" → answered from 2 articles (standard)
+## [2026-06-08] query | "受け口配列の書き方を教えて" → answered from 2 articles (standard)
+## [2026-06-08] query | "呼び口配列の書き方を教えて" → answered from 4 articles (standard)
+## [2026-06-08] query | "合流の書き方" → answered from 1 article (standard)
+## [2026-06-08] query | "基本的なコンポーネント図の書き方" → answered from 1 article (standard)
+## [2026-06-08] query | "TECSコンポーネント図の書き方" → answered from 1 article (standard)
+## [2026-06-08] query | "複合セルとは何か" → answered from 3 articles (standard)
+## [2026-06-08] query | "TECSコンポーネント図とは何か" → answered from 2 articles (standard)
+## [2026-06-08] query | "アクティブセルとは何か" → answered from 4 articles (standard)
+## [2026-06-08] query | "コンテキストとは何か" → answered from 4 articles (standard)
+## [2026-06-08] query | "受け口配列とは何か" → answered from 3 articles (standard)
+## [2026-06-08] query | "結合とは何か" → answered from 3 articles (standard)
+## [2026-06-07] query | "TECS仕様書-呼び口とは何か" → answered from 3 articles (standard)
+## [2026-06-07] query | "受け口とは何か" → answered from 3 articles (standard)
+## [2026-06-07] query | "セルタイプとは何か" → answered from 3 articles (standard)
+## [2026-06-07] query | "セルとは何か" → answered from 3 articles (standard)
+## [2026-06-07] query | "コンポーネントとは何か" → answered from 2 articles (standard)
+## [2026-06-07] query | "TECS仕様書の目次をつくって" → answered from 3 articles + tecs-overview (standard)
+## [2026-06-07] query | "TECS仕様書の目次" → answered from 3 articles (standard)
+## [2026-05-28] ingest | tecsgen コマンド詳細リファレンス (raw/articles/2026-05-28-tecsgen-command-detail.md)
+## [2026-05-28] ingest | tecsmerge コマンド詳細リファレンス (raw/articles/2026-05-28-tecsmerge-command-detail.md)
+## [2026-05-28] ingest | tecsflow コマンド詳細リファレンス (raw/articles/2026-05-28-tecsflow-command-detail.md)
+## [2026-05-28] ingest | CDL 名前付けの慣習 (raw/articles/2026-05-28-cdl-naming-conventions.md)
+## [2026-05-28] ingest | CDL 前置部（import_C/import/typedef/struct/const）(raw/articles/2026-05-28-cdl-preface-syntax.md)
+## [2026-05-28] ingest | MrubyBridgePlugin 詳細リファレンス (raw/articles/2026-05-28-plugin-mruby-bridge-detail.md)
+## [2026-05-28] ingest | TECS::*Pointer クラスリファレンス（mruby）(raw/articles/2026-05-28-mruby-tecs-pointer-class.md)
+## [2026-05-28] ingest | TECS::StructTAG クラスリファレンス（mruby）(raw/articles/2026-05-28-mruby-tecs-struct-class.md)
+## [2026-05-29] lint | 13 checks, 0 critical, 4 warnings, 0 suggestions, 4 auto-fixed
+## [2026-05-29] compile | 9 sources → 2 new articles (cdl-naming-conventions, mruby-api), 4 updated (tecsgen-commands, cdl-language, plugins, mruby-integration)
+## [2026-05-28] ingest | CDL 未記載事項 (raw/articles/2026-05-28-cdl-undocumented.md)
+## [2026-05-06] init | Wiki initialized
+## [2026-05-06] ingest | TECS Reference Manual — Index (raw/articles/2026-05-06-tecs-reference-manual-index.md)
+## [2026-05-06] ingest | TECS マニュアル ReadTheDocs 目次 (raw/articles/2026-05-06-tecs-readthedocs-index.md)
+## [2026-05-06] ingest | TECS マニュアルのライセンスと TECS WG (raw/articles/2026-05-06-tecs-license-and-wg.md)
+## [2026-05-06] ingest | 組込みコンポーネントシステム TECS 仕様 (raw/articles/2026-05-06-tecs-spec-overview.md)
+## [2026-05-06] ingest | TECS コンポーネント図（TCD）リファレンス (raw/articles/2026-05-06-tecs-component-diagram.md)
+## [2026-05-06] ingest | TECS CDL リファレンス (raw/articles/2026-05-06-tecs-cdl-reference.md)
+## [2026-05-06] ingest | TECS コンポーネント実装モデルリファレンス (raw/articles/2026-05-06-tecs-implementation-model.md)
+## [2026-05-06] ingest | ASP3+TECS ドキュメント概要 (raw/articles/2026-05-06-asp3-tecs-index.md)
+## [2026-05-06] ingest | ATK2+TECS ドキュメント概要 (raw/articles/2026-05-06-atk2-tecs-index.md)
+## [2026-05-06] ingest | mruby on ev3rt+TECS 概要 (raw/articles/2026-05-06-mruby-ev3rt-tecs-index.md)
+## [2026-05-06] ingest | mruby on GR-PEACH+TECS 概要 (raw/articles/2026-05-06-mruby-gr-peach-tecs-index.md)
+## [2026-05-06] ingest | TINET+TECS 概要 (raw/articles/2026-05-06-tinet-tecs-index.md)
+## [2026-05-06] ingest | TLSF+TECS 概要 (raw/articles/2026-05-06-tlsf-tecs-index.md)
+## [2026-05-06] ingest | TECS プラグインリファレンス (raw/articles/2026-05-06-tecs-plugin-reference.md)
+## [2026-05-06] ingest | TECS コマンドリファレンス（tecsgen/tecsmerge/tecsflow） (raw/articles/2026-05-06-tecs-command-reference.md)
+## [2026-05-06] ingest | TECS 参考リンク集 (raw/articles/2026-05-06-tecs-reference-links.md)
+## [2026-05-07] structural-fix | Rebuilt stale indexes — topics/_index.md (5 articles), references/_index.md (3 articles), wiki/_index.md, _index.md article count corrected from 0→10
+
+## [2026-05-18] query | "TECSの基本要素は" → answered from 3 articles (standard)
+
+## [2026-05-18] query | "結合とは何か" → answered from 3 articles (standard)
+
+## [2026-05-19] ingest | CDL シグニチャ記述詳細リファレンス (raw/articles/2026-05-19-cdl-signature-detail.md)
+## [2026-05-19] ingest | CDL セルタイプ記述詳細リファレンス (raw/articles/2026-05-19-cdl-celltype-detail.md)
+## [2026-05-19] ingest | CDL 組上げ記述（セル記述）詳細リファレンス (raw/articles/2026-05-19-cdl-cell-binding-detail.md)
+## [2026-05-19] ingest | TECS セルタイプコード実装リファレンス (raw/articles/2026-05-19-imp-celltype-code-detail.md)
+## [2026-05-19] ingest | C2TECSBridgePlugin リファレンス (raw/articles/2026-05-19-plugin-c2tecs-bridge.md)
+## [2026-05-19] ingest | TECS セルタイプコード マクロ リファレンス (raw/articles/2026-05-19-imp-macros-detail.md)
+## [2026-05-19] ingest | TECS 呼出し制限 (restrict) — 受け口アクセス制御 (raw/articles/2026-05-19-spc-restrict.md)
+## [2026-05-19] ingest | TECS 動的結合 — 実行時の呼び口・受け口結合変更 (raw/articles/2026-05-19-spc-dynamic-join.md)
+## [2026-05-19] ingest | TECS 初期化コード — INITIALIZE_TECS() マクロ (raw/articles/2026-05-19-imp-initialize.md)
+## [2026-05-19] ingest | TECS ファクトリ実装 — コンフィギュレーションファイル生成 (raw/articles/2026-05-19-imp-factory.md)
+## [2026-05-19] ingest | TECS FOREACH_CELL マクロ — 全セルへの反復処理 (raw/articles/2026-05-19-imp-foreach.md)
+## [2026-05-19] ingest | TECS アロケータ — send/receive 引数のメモリ管理 (raw/articles/2026-05-19-imp-allocator.md)
+## [2026-05-19] ingest | TECS セルタイプ実装ファイル一覧 (raw/articles/2026-05-19-imp-files.md)
+## [2026-05-19] ingest | CDL 複合セルタイプ記述 — composite リファレンス (raw/articles/2026-05-19-cdl-composite.md)
+## [2026-05-19] ingest | CDL ネームスペース記述 — 名前衝突回避 (raw/articles/2026-05-19-cdl-namespace.md)
+## [2026-05-19] ingest | CDL リージョン記述 — セルレイアウト・アクセス制御 (raw/articles/2026-05-19-cdl-region.md)
+## [2026-05-19] ingest | CDL 式・初期化子リファレンス (raw/articles/2026-05-19-cdl-expression.md)
+## [2026-05-19] ingest | TECS CDL 型システム — 組込み型と typedef 型 (raw/articles/2026-05-19-cdl-type.md)
+## [2026-05-19] ingest | MrubyInfoBridgePlugin — TECSInfo を使った mruby ブリッジ (raw/articles/2026-05-19-plugin-mruby-info-bridge.md)
+## [2026-05-19] ingest | TECS CDL 字句仕様 — キーワード・識別子・リテラル (raw/articles/2026-05-19-cdl-lex.md)
+## [2026-05-19] ingest | TECS CDL 名前有効範囲 — スコープルール (raw/articles/2026-05-19-cdl-scope.md)
+## [2026-05-19] ingest | RepeatCellPlugin / RepeatJoinPlugin — セル・結合の繰り返し生成 (raw/articles/2026-05-19-plugin-repeat-cell-join.md)
+## [2026-05-19] ingest | ASP3+TECS tTask セルタイプリファレンス (raw/articles/2026-05-19-asp3-task.md)
+## [2026-05-19] ingest | ASP3+TECS tEventflag セルタイプリファレンス (raw/articles/2026-05-19-asp3-eventflag.md)
+## [2026-05-19] ingest | ASP3+TECS tSemaphore セルタイプリファレンス (raw/articles/2026-05-19-asp3-semaphore.md)
+## [2026-05-19] ingest | ASP3+TECS tISR セルタイプリファレンス (raw/articles/2026-05-19-asp3-isr.md)
+## [2026-05-19] ingest | ASP3+TECS tDataqueue セルタイプリファレンス (raw/articles/2026-05-19-asp3-dataqueue.md)
+## [2026-05-19] ingest | ASP3+TECS tFixedSizeMemoryPool セルタイプリファレンス (raw/articles/2026-05-19-asp3-fixedsizememorypool.md)
+## [2026-05-19] ingest | ASP3+TECS tInitializeRoutine セルタイプリファレンス (raw/articles/2026-05-19-asp3-initializeroutine.md)
+## [2026-05-19] ingest | ASP3+TECS tPriorityDataqueue セルタイプリファレンス (raw/articles/2026-05-19-asp3-prioritydataqueue.md)
+## [2026-05-19] ingest | ASP3+TECS tTerminateRoutine セルタイプリファレンス (raw/articles/2026-05-19-asp3-terminateroutine.md)
+## [2026-05-19] ingest | ASP3+TECS tAlarmNotifier/tCyclicNotifier タイムイベント通知リファレンス (raw/articles/2026-05-19-asp3-timeeventnotifier.md)
+## [2026-05-19] compile | 32 sources → 3 new articles (advanced-cdl-features, implementation-patterns, asp3-kernel-objects), 4 updated (cdl-language, implementation-model, plugins, rtos-integration)
+## [2026-05-19] lint | 13 checks, 0 critical, 15 warnings (4 missing bidirectional links, 10 missing volatility, 1 stale index entry), 0 suggestions, 15 auto-fixed
+## [2026-05-20] query | "結合の種類を教えて" → answered from 4 articles (standard)
+
+## [2026-06-07] query | "シグニチャとは何か" → answered from 2 articles (standard)
+
+## [2026-06-08] ingest | CDL シグニチャ記述例（具体的な構文サンプル集） (raw/articles/2026-06-08-cdl-signature-examples.md)
+
+## [2026-06-08] compile | 1 source → 1 new article (cdl-signature-examples), 1 updated (cdl-language)
+
+## [2026-06-08] lint | 8 checks, 0 critical, 4 warnings, 0 suggestions, 0 candidates, 4 auto-fixed
+## [2026-06-11] query | "合流の書き方を教えて" → answered from 2 articles + 2 raw sources (standard)
+## [2026-06-11] query | "合流の書き方を教えて" → answered from 2 articles + 2 raw sources (standard)
+## [2026-06-11] query | "呼び口配列の書き方を教えて" → answered from 4 articles + 2 raw sources (standard)
+
+## [2026-06-11] compile | No new sources found (last compiled 2026-06-08). Index maintenance: raw/_index.md rebuilt (41 missing entries restored).
+
+## [2026-06-11] lint | 13 checks, 0 critical, 2 warnings, 1 suggestion, 0 candidates, 0 auto-fixed
+
+## [2026-06-11] lint --fix | 13 checks, 0 critical, 2 warnings, 1 suggestion, 0 candidates, 0 auto-fixed
+
+## [2026-06-11] lint | 13 checks, 0 critical, 1 warning, 0 suggestions, 0 candidates, 0 auto-fixed
+## [2026-06-12] query | "RPCの書き方を教えて" → answered from 4 articles (standard)
